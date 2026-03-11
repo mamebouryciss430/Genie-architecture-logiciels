@@ -1,0 +1,14 @@
+{
+    "name": "bamboguirassy/designpattern-mi",
+    "autoload": {
+        "psr-4": {
+            "src\\": "src/"        }
+    },
+    "authors": [
+        {
+            "name": "Moussa FOFANA",
+            "email": "didegassama@gmail.com"
+        }
+    ],
+    "require": {}
+}
